@@ -325,10 +325,9 @@ a:hover {
 
 #slider li {
 	color: #fff;
-	height: 886px;
+	height: 986px;
 	background: no-repeat 50% 0;
 	background-size: cover;
-	
 }
 
 #slider h3 {
@@ -444,9 +443,9 @@ a:hover {
 }
 
 .products article {
-	width: 335px;
-	padding: 12px 8 0;
-	height: 505px;
+	width: 235px;
+	padding: 18px 0 0;
+	height: 405px;
 	border: 1px solid #d3d3d3;
 	background-color: #fff;
 	text-align: center;
@@ -463,7 +462,7 @@ a:hover {
 .last-products .products article {
 	border-top: 0;
 	border-bottom: 0;
-	height: 210px;
+	height: 403px;
 }
 
 .last-products .bx-next:after {
@@ -1366,14 +1365,10 @@ h1 {
 
 @media (-webkit-min-device-pixel-ratio: 2), (min-reso#lution: 192dpi) { 
 
-#logo {
-	width: 100px; /* or your actual logo width */
-	height: 100px; /* or your actual logo height */
-	display: block; /* ensure it's rendered */
-	background-image: url(../images/ring3.jpeg);
-	background-repeat: no-repeat;
-	background-size: contain; /* or cover, based on your need */
-}
+	#logo {
+		background-image: url(../images/logo@2x.png);
+		background-size: cover;
+	}
 
 	#header .right-links span {
 		background-image: url(../images/ico_header@2x.png);
