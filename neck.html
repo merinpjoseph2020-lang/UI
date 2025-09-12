@@ -1,190 +1,189 @@
 <!DOCTYPE html>
-<!--[if IE 8]> <html class="ie8 oldie" lang="en"> <![endif]-->
-<!--[if gt IE 8]><!--> <html lang="en"> <!--<![endif]-->
+<html lang="en">
 <head>
-	<meta charset="utf-8">
-	<title>Diana’s jewelry</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no">
-	<link rel="stylesheet" media="all" href="css/style.css">
-	<!--[if lt IE 9]>
-		<script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-	<![endif]-->
+  <meta charset="utf-8">
+  <title>Diana’s Jewelry - Collection</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    /* ===== Global Styles ===== */
+    body { margin: 0; font-family: 'Poppins', sans-serif; background: #fff; color: #222; }
+    a { text-decoration: none; color: inherit; }
+
+    /* ===== Header ===== */
+    header { background: #fff; padding: 20px 40px; border-bottom: 1px solid #eee; display: flex; justify-content: space-between; align-items: center; }
+    #logo { font-size: 26px; font-weight: bold; color: #d4af37; letter-spacing: 1px; }
+    .right-links ul { display: flex; list-style: none; margin: 0; padding: 0; gap: 20px; }
+    .right-links a { font-size: 14px; color: #333; transition: 0.3s; }
+    .right-links a:hover { color: #d4af37; }
+
+    /* ===== Navigation ===== */
+    nav { background: #111; }
+    nav ul { display: flex; justify-content: center; list-style: none; margin: 0; padding: 0; }
+    nav ul li a { color: #fff; padding: 15px 20px; display: block; font-size: 15px; transition: 0.3s; }
+    nav ul li a:hover { background: #d4af37; color: #111; border-radius: 4px; }
+
+    /* ===== Breadcrumbs ===== */
+    #breadcrumbs { padding: 12px 40px; background: #f8f8f8; font-size: 14px; }
+    #breadcrumbs a { color: #d4af37; }
+
+    /* ===== Product Grid ===== */
+    .container { padding: 40px; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+    
+    .card { position: relative; background: #fff; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); overflow: hidden; transition: 0.3s; }
+    .card:hover { transform: translateY(-8px); box-shadow: 0 6px 25px rgba(0,0,0,0.12); }
+    
+    .card img { width: 100%; height: 300px; object-fit: cover; transition: transform 0.5s; }
+    .card:hover img { transform: scale(1.05); }
+    
+    .card-content { text-align: center; padding: 20px; }
+    .card-content h3 { font-size: 16px; margin: 10px 0; color: #333; font-weight: 500; }
+    .card-content h4 { font-size: 18px; color: #d4af37; margin-bottom: 18px; font-weight: 600; }
+
+    /* ===== Wishlist & Cart Button Row ===== */
+    .actions { display: flex; justify-content: center; align-items: center; gap: 12px; }
+    .wishlist { background: rgba(255,255,255,0.9); border-radius: 50%; padding: 10px; cursor: pointer; transition: 0.3s; font-size: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    .wishlist:hover { background: #d4af37; color: #fff; }
+    
+    .btn-add { display: inline-flex; align-items: center; gap: 8px; padding: 10px 20px; background: #d4af37; color: #fff; border-radius: 25px; font-size: 14px; transition: 0.3s; }
+    .btn-add:hover { background: #b38e2e; }
+
+    /* ===== Footer ===== */
+    footer { background: #111; color: #ccc; padding: 50px 40px; margin-top: 40px; }
+    footer h3 { color: #fff; margin-bottom: 15px; }
+    footer .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; }
+    footer ul { list-style: none; padding: 0; margin: 0; }
+    footer ul li a { color: #ccc; transition: 0.3s; }
+    footer ul li a:hover { color: #d4af37; }
+    .copy { text-align: center; margin-top: 20px; font-size: 13px; color: #aaa; }
+
+    footer input { padding: 10px; width: 70%; border: none; border-radius: 25px; outline: none; margin-bottom: 10px; }
+    footer button { padding: 10px 20px; background: #d4af37; color: #fff; border: none; border-radius: 25px; cursor: pointer; transition: 0.3s; }
+    footer button:hover { background: #b38e2e; }
+  </style>
 </head>
 <body>
 
-	<header id="header">
-		<div class="container">
-			<a href="index.html" id="logo" title="Diana’s jewelry">Diana’s jewelry</a>
-			<div class="right-links">
-				<ul>
-					<li><a href="#"><span class="ico-account"></span>Account</a></li>
-					<li><a href="#"><span class="ico-signout"></span>Sign out</a></li>
-				</ul>
-			</div>
-		</div>
-		<!-- / container -->
-	</header>
-	<!-- / header -->
+  <!-- Header -->
+  <header>
+    <a href="index.html" id="logo">Diana’s Jewelry</a>
+    <div class="right-links">
+      <ul>
+        <li><a href="#">Account</a></li>
+        <li><a href="#">Sign out</a></li>
+      </ul>
+    </div>
+  </header>
 
-	<nav id="menu">
-		<div class="container">
-			<div class="trigger"></div>
-			<ul>
-				<li><a href="products.html">New collection</a></li>
-				<li><a href="neck.html">necklaces</a></li>
-				<li><a href="ear.html">earrings</a></li>
-				<li><a href="ring.html">Rings</a></li>
-				<li><a href="products.html">Gift cards</a></li>
-				<li><a href="products.html">Promotions</a></li>
-			</ul>
-		</div>
-		<!-- / container -->
-	</nav>
-	<!-- / navigation -->
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="products.html">New collection</a></li>
+      <li><a href="neck.html">Necklaces</a></li>
+      <li><a href="ear.html">Earrings</a></li>
+      <li><a href="ring.html">Rings</a></li>
+      <li><a href="bracelet.html">Bracelets</a></li>
+      <li><a href="about.html">About us</a></li>
+      <li><a href="contact.html">Contact us</a></li>
+    </ul>
+  </nav>
 
-	<div id="breadcrumbs">
-		<div class="container">
-			<ul>
-				<li><a href="#">Home</a></li>
-				<li>Product results</li>
-			</ul>
-		</div>
-		<!-- / container -->
-	</div>
-	<!-- / body -->
+  <!-- Breadcrumbs -->
+  <div id="breadcrumbs">
+    <a href="index.html">Home</a> › Product results
+  </div>
 
-	<div id="body">
-		<div class="container">
-			<div class="pagination">
-				<ul>
-					<li><a href="#"><span class="ico-prev"></span></a></li>
-					<li><a href="#">1</a></li>
-					<li class="active"><a href="#">2</a></li>
-					<li><a href="#">3</a></li>
-					<li><a href="#">4</a></li>
-					<li><a href="#">5</a></li>
-					<li><a href="#"><span class="ico-next"></span></a></li>
-				</ul>
-			</div>
-			
-				
-				<div id="content">
-					<section class="products">
-						<article>
-							<a href="product.html"><img src="images/necklace_2_11zon.jpeg" alt=""></a>
-							<h3><a href="product.html">Lorem ipsum dolor</a></h3>
-							<h4><a href="product.html">₹990.00</a></h4>
-							<a href="cart.html" class="btn-add">Add to cart</a>
-						</article>
-						<article>
-							<a href="product.html"><img src="images/neck3_1_4_11zon.jpeg" alt=""></a>
-							<h3><a href="product.html">cupidatat non proident</a></h3>
-							<h4><a href="product.html">₹1 200.00</a></h4>
-							<a href="cart.html" class="btn-add">Add to cart</a>
-						</article>
-						<article>
-							<a href="product.html"><img src="images/neck4_2_3_11zon.jpeg" alt=""></a>
-							<h3><a href="product.html">Duis aute irure</a></h3>
-							<h4><a href="product.html">₹2 650.00</a></h4>
-							<a href="cart.html" class="btn-add">Add to cart</a>
-						</article>
-						<article>
-							<a href="product.html"><img src="images/necklace_2_11zon.jpeg" alt=""></a>
-							<h3><a href="product.html">magna aliqua</a></h3>
-							<h4><a href="product.html">₹3 500.00</a></h4>
-							<a href="cart.html" class="btn-add">Add to cart</a>
-						</article>
-						<article>
-							<a href="product.html"><img src="images/ring5_2_11zon.jpeg" alt=""></a>
-							<h3><a href="product.html">Lorem ipsum dolor</a></h3>
-							<h4><a href="product.html">₹1 500.00</a></h4>
-							<a href="cart.html" class="btn-add">Add to cart</a>
-						</article>
-						<article>
-							<a href="product.html"><img src="images/ring6_4_11zon.jpeg" alt=""></a>
-							<h3><a href="product.html">cupidatat non proident</a></h3>
-							<h4><a href="product.html">₹3 200.00</a></h4>
-							<a href="cart.html" class="btn-add">Add to cart</a>
-						</article>
-						<article>
-							<a href="product.html"><img src="images/r8_1_11zon.jpeg" alt=""></a>
-							<h3><a href="product.html">Duis aute irure</a></h3>
-							<h4><a href="product.html">₹2 650.00</a></h4>
-							<a href="cart.html" class="btn-add">Add to cart</a>
-						</article>
-						<article>
-							<a href="product.html"><img src="images/17.jpg" alt=""></a>
-							<h3><a href="product.html">magna aliqua</a></h3>
-							<h4><a href="product.html">₹3 500.00</a></h4>
-							<a href="cart.html" class="btn-add">Add to cart</a>
-						</article>
-					</section>
-				</div>
-				<!-- / content -->
-			</div>
-			<div class="pagination">
-				<ul>
-					<li><a href="#"><span class="ico-prev"></span></a></li>
-					<li><a href="#">1</a></li>
-					<li class="active"><a href="#">2</a></li>
-					<li><a href="#">3</a></li>
-					<li><a href="#">4</a></li>
-					<li><a href="#">5</a></li>
-					<li><a href="#"><span class="ico-next"></span></a></li>
-				</ul>
-			</div>
-		</div>
-		<!-- / container -->
-	</div>
-	<!-- / body -->
+  <!-- Product Section -->
+  <div class="container">
+    <section class="products">
+      
+      <div class="card">
+        <img src="images/necklace_2_11zon.jpeg" alt="">
+        <div class="card-content">
+          <h3>Elegant Gold Necklace</h3>
+          <h4>₹9,900.00</h4>
+          <div class="actions">
+            <div class="wishlist">♡</div>
+            <a href="cart.html" class="btn-add">🛒 Add to cart</a>
+          </div>
+        </div>
+      </div>
 
-	<footer id="footer">
-		<div class="container">
-			<div class="cols">
-				<div class="col">
-					<h3>Frequently Asked Questions</h3>
-					<ul>
-						<li><a href="#">Fusce eget dolor adipiscing </a></li>
-						<li><a href="#">Posuere nisl eu venenatis gravida</a></li>
-						<li><a href="#">Morbi dictum ligula mattis</a></li>
-						<li><a href="#">Etiam diam vel dolor luctus dapibus</a></li>
-						<li><a href="#">Vestibulum ultrices magna </a></li>
-					</ul>
-				</div>
-				<div class="col media">
-					<h3>Social media</h3>
-					<ul class="social">
-						<li><a href="#"><span class="ico ico-fb"></span>Facebook</a></li>
-						<li><a href="#"><span class="ico ico-tw"></span>Twitter</a></li>
-						<li><a href="#"><span class="ico ico-gp"></span>Google+</a></li>
-						<li><a href="#"><span class="ico ico-pi"></span>Pinterest</a></li>
-					</ul>
-				</div>
-				<div class="col contact">
-					<h3>Contact us</h3>
-					<p>Diana’s Jewelry INC.<br>54233 Avenue Street<br>New York</p>
-					<p><span class="ico ico-em"></span><a href="#">contact@dianasjewelry.com</a></p>
-					<p><span class="ico ico-ph"></span>(590) 423 446 924</p>
-				</div>
-				<div class="col newsletter">
-					<h3>Join our newsletter</h3>
-					<p>Sed ut perspiciatis unde omnis iste natus sit voluptatem accusantium doloremque laudantium.</p>
-					<form action="#">
-						<input type="text" placeholder="Your email address...">
-						<button type="submit"></button>
-					</form>
-				</div>
-			</div>
-			<p class="copy">Copyright 2013 Jewelry. All rights reserved.</p>
-		</div>
-		<!-- / container -->
-	</footer>
-	<!-- / footer -->
+      <div class="card">
+        <img src="images/neck3_1_4_11zon.jpeg" alt="">
+        <div class="card-content">
+          <h3>Diamond Pendant</h3>
+          <h4>₹12,000.00</h4>
+          <div class="actions">
+            <div class="wishlist">♡</div>
+            <a href="cart.html" class="btn-add">🛒 Add to cart</a>
+          </div>
+        </div>
+      </div>
 
+      <div class="card">
+        <img src="images/ring5_2_11zon.jpeg" alt="">
+        <div class="card-content">
+          <h3>Platinum Ring</h3>
+          <h4>₹15,500.00</h4>
+          <div class="actions">
+            <div class="wishlist">♡</div>
+            <a href="cart.html" class="btn-add">🛒 Add to cart</a>
+          </div>
+        </div>
+      </div>
 
-	<script src="http://code.jquery.com/jquery-1.11.1.min.js"></script>
-	<script>window.jQuery || document.write("<script src='js/jquery-1.11.1.min.js'>\x3C/script>")</script>
-	<script src="js/plugins.js"></script>
-	<script src="js/main.js"></script>
+      <div class="card">
+        <img src="images/ring6_4_11zon.jpeg" alt="">
+        <div class="card-content">
+          <h3>Rose Gold Band</h3>
+          <h4>₹13,200.00</h4>
+          <div class="actions">
+            <div class="wishlist">♡</div>
+            <a href="cart.html" class="btn-add">🛒 Add to cart</a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="cols">
+      <div>
+        <h3>FAQs</h3>
+        <ul>
+          <li><a href="#">Shipping Information</a></li>
+          <li><a href="#">Return Policy</a></li>
+          <li><a href="#">Jewelry Care</a></li>
+          <li><a href="#">Warranty</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Follow us</h3>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Pinterest</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact us</h3>
+        <p>Diana’s Jewelry INC.<br>54233 Avenue Street<br>New York</p>
+        <p>Email: <a href="#">contact@dianasjewelry.com</a></p>
+        <p>Phone: (590) 423 446 924</p>
+      </div>
+      <div>
+        <h3>Join our newsletter</h3>
+        <form>
+          <input type="text" placeholder="Your email...">
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <p class="copy">© 2025 Diana’s Jewelry. All rights reserved.</p>
+  </footer>
+
 </body>
 </html>

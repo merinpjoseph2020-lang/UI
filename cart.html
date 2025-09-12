@@ -1,174 +1,112 @@
 <!DOCTYPE html>
-<!--[if IE 8]> <html class="ie8 oldie" lang="en"> <![endif]-->
-<!--[if gt IE 8]><!--> <html lang="en"> <!--<![endif]-->
+<html lang="en">
 <head>
-	<meta charset="utf-8">
-	<title>Diana’s jewelry</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no">
-	<link rel="stylesheet" media="all" href="css/style.css">
-	<!--[if lt IE 9]>
-		<script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-	<![endif]-->
+  <meta charset="UTF-8">
+  <title>Diana’s Jewelry - Cart</title>
 </head>
-<body>
+<body style="font-family:Arial, sans-serif; margin:0; background:#fafafa; color:#333;">
 
-	<header id="header">
-		<div class="container">
-			<a href="index.html" id="logo" title="Diana’s jewelry">Diana’s jewelry</a>
-			<div class="right-links">
-				<ul>
-					<li><a href="cart.html"><span class="ico-products"></span>3 products, $4 500.00</a></li>
-					<li><a href="#"><span class="ico-account"></span>Account</a></li>
-					<li><a href="#"><span class="ico-signout"></span>Sign out</a></li>
-				</ul>
-			</div>
-		</div>
-		<!-- / container -->
-	</header>
-	<!-- / header -->
+  <!-- Header -->
+  <header style="background:#d4af37; color:#fff; padding:20px; text-align:center;">
+    <h1 style="margin:0;">Diana’s Jewelry</h1>
+    <p style="margin:5px 0 0;">Your Shopping Cart</p>
+  </header>
 
-	<nav id="menu">
-		<div class="container">
-			<div class="trigger"></div>
-			<ul>
-				<li><a href="products.html">New collection</a></li>
-				<li><a href="products.html">necklaces</a></li>
-				<li><a href="products.html">earrings</a></li>
-				<li><a href="products.html">Rings</a></li>
-				<li><a href="products.html">Gift cards</a></li>
-				<li><a href="products.html">Promotions</a></li>
-			</ul>
-		</div>
-		<!-- / container -->
-	</nav>
-	<!-- / navigation -->
+  <!-- Breadcrumbs -->
+  <div style="background:#f8f8f8; padding:10px 20px; font-size:14px;">
+    <a href="index.html" style="color:#d4af37; text-decoration:none;">Home</a> › Cart
+  </div>
 
-	<div id="breadcrumbs">
-		<div class="container">
-			<ul>
-				<li><a href="index.html">Home</a></li>
-				<li>Cart</li>
-			</ul>
-		</div>
-		<!-- / container -->
-	</div>
-	<!-- / body -->
+  <!-- Cart Container -->
+  <div style="max-width:1000px; margin:30px auto; display:flex; gap:20px; padding:0 20px;">
 
-	<div id="body">
-		<div class="container">
-			<div id="content" class="full">
-				<div class="cart-table">
-					<table>
-						<tr>
-							<th class="items">Items</th>
-							<th class="price">Price</th>
-							<th class="qnt">Quantity</th>
-							<th class="total">Total</th>
-							<th class="delete"></th>
-						</tr>
-						<tr>
-							<td class="items">
-								<div class="image">
-									<img src="images/6.jpg" alt="">
-								</div>
-								<h3><a href="#">Lorem ipsum dolor</a></h3>
-								<p>Dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi.</p>
-							</td>
-							<td class="price">$1 350.00</td>
-							<td class="qnt"><select><option>1</option><option>1</option></select></td>
-							<td class="total">$1 350.00</td>
-							<td class="delete"><a href="#" class="ico-del"></a></td>
-						</tr>
-						<tr>
-							<td class="items">
-								<div class="image">
-									<img src="images/61.jpg" alt="">
-								</div>
-								<h3><a href="#">illum qui dolorem eum fugiat</a></h3>
-								<p>Quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum.</p>
-							</td>
-							<td class="price">$2 100.00</td>
-							<td class="qnt"><select><option>1</option><option>1</option></select></td>
-							<td class="total">$2 100.00</td>
-							<td class="delete"><a href="#" class="ico-del"></a></td>
-						</tr>
-						<tr>
-							<td class="items">
-								<div class="image">
-									<img src="images/62.jpg" alt="">
-								</div>
-								<h3><a href="#">accusantium doloremque laudantium</a></h3>
-								<p>Quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum.</p>
-							</td>
-							<td class="price">$1 050.00</td>
-							<td class="qnt"><select><option>1</option><option>1</option></select></td>
-							<td class="total">$1 050.00</td>
-							<td class="delete"><a href="#" class="ico-del"></a></td>
-						</tr>
-					</table>
-				</div>
+    <!-- Cart Items -->
+    <div style="flex:2;">
+      
+      <!-- Cart Item -->
+      <div style="display:flex; background:#fff; border-radius:8px; padding:15px; margin-bottom:15px; box-shadow:0 2px 6px rgba(0,0,0,0.1);">
+        <img src="images/6.jpg" alt="Product" style="width:120px; height:120px; border-radius:8px; object-fit:cover; margin-right:15px;">
+        <div style="flex:1;">
+          <h3 style="margin:0 0 10px; font-size:18px;">Lorem ipsum dolor</h3>
+          <p style="font-size:14px; color:#555;">Claw-set in 14k Yellow gold is the cushion aquamarine that captivates the senses with its pleasing hue.</p>
+          <div style="display:flex; align-items:center; justify-content:space-between; margin-top:10px;">
+            <div>
+              <label style="font-size:14px; font-weight:bold;">Qty:</label>
+              <select style="padding:5px; border-radius:4px; border:1px solid #ccc;">
+                <option>1</option>
+                <option>2</option>
+              </select>
+            </div>
+            <p style="font-weight:bold; font-size:16px; margin:0;">$1,350.00</p>
+            <a href="#" style="color:red; text-decoration:none; font-size:18px;">✖</a>
+          </div>
+        </div>
+      </div>
 
-				<div class="total-count">
-					<h4>Subtotal: $4 500.00</h4>
-					<p>+shippment: $30.00</p>
-					<h3>Total to pay: <strong>$4 530.00</strong></h3>
-					<a href="#" class="btn-grey">Finalize and pay</a>
-				</div>
-		
-			</div>
-			<!-- / content -->
-		</div>
-		<!-- / container -->
-	</div>
-	<!-- / body -->
+      <!-- Cart Item -->
+      <div style="display:flex; background:#fff; border-radius:8px; padding:15px; margin-bottom:15px; box-shadow:0 2px 6px rgba(0,0,0,0.1);">
+        <img src="images/61.jpg" alt="Product" style="width:120px; height:120px; border-radius:8px; object-fit:cover; margin-right:15px;">
+        <div style="flex:1;">
+          <h3 style="margin:0 0 10px; font-size:18px;">Illum qui dolorem eum fugiat</h3>
+          <p style="font-size:14px; color:#555;">Quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas.</p>
+          <div style="display:flex; align-items:center; justify-content:space-between; margin-top:10px;">
+            <div>
+              <label style="font-size:14px; font-weight:bold;">Qty:</label>
+              <select style="padding:5px; border-radius:4px; border:1px solid #ccc;">
+                <option>1</option>
+                <option>2</option>
+              </select>
+            </div>
+            <p style="font-weight:bold; font-size:16px; margin:0;">$2,100.00</p>
+            <a href="#" style="color:red; text-decoration:none; font-size:18px;">✖</a>
+          </div>
+        </div>
+      </div>
 
-	<footer id="footer">
-		<div class="container">
-			<div class="cols">
-				<div class="col">
-					<h3>Frequently Asked Questions</h3>
-					<ul>
-						<li><a href="#">Fusce eget dolor adipiscing </a></li>
-						<li><a href="#">Posuere nisl eu venenatis gravida</a></li>
-						<li><a href="#">Morbi dictum ligula mattis</a></li>
-						<li><a href="#">Etiam diam vel dolor luctus dapibus</a></li>
-						<li><a href="#">Vestibulum ultrices magna </a></li>
-					</ul>
-				</div>
-				<div class="col media">
-					<h3>Social media</h3>
-					<ul class="social">
-						<li><a href="#"><span class="ico ico-fb"></span>Facebook</a></li>
-						<li><a href="#"><span class="ico ico-tw"></span>Twitter</a></li>
-						<li><a href="#"><span class="ico ico-gp"></span>Google+</a></li>
-						<li><a href="#"><span class="ico ico-pi"></span>Pinterest</a></li>
-					</ul>
-				</div>
-				<div class="col contact">
-					<h3>Contact us</h3>
-					<p>Diana’s Jewelry INC.<br>54233 Avenue Street<br>New York</p>
-					<p><span class="ico ico-em"></span><a href="#">contact@dianasjewelry.com</a></p>
-					<p><span class="ico ico-ph"></span>(590) 423 446 924</p>
-				</div>
-				<div class="col newsletter">
-					<h3>Join our newsletter</h3>
-					<p>Sed ut perspiciatis unde omnis iste natus sit voluptatem accusantium doloremque laudantium.</p>
-					<form action="#">
-						<input type="text" placeholder="Your email address...">
-						<button type="submit"></button>
-					</form>
-				</div>
-			</div>
-			<p class="copy">Copyright 2013 Jewelry. All rights reserved.</p>
-		</div>
-		<!-- / container -->
-	</footer>
-	<!-- / footer -->
+      <!-- Cart Item -->
+      <div style="display:flex; background:#fff; border-radius:8px; padding:15px; margin-bottom:15px; box-shadow:0 2px 6px rgba(0,0,0,0.1);">
+        <img src="images/62.jpg" alt="Product" style="width:120px; height:120px; border-radius:8px; object-fit:cover; margin-right:15px;">
+        <div style="flex:1;">
+          <h3 style="margin:0 0 10px; font-size:18px;">Accusantium doloremque laudantium</h3>
+          <p style="font-size:14px; color:#555;">Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit.</p>
+          <div style="display:flex; align-items:center; justify-content:space-between; margin-top:10px;">
+            <div>
+              <label style="font-size:14px; font-weight:bold;">Qty:</label>
+              <select style="padding:5px; border-radius:4px; border:1px solid #ccc;">
+                <option>1</option>
+                <option>2</option>
+              </select>
+            </div>
+            <p style="font-weight:bold; font-size:16px; margin:0;">$1,050.00</p>
+            <a href="#" style="color:red; text-decoration:none; font-size:18px;">✖</a>
+          </div>
+        </div>
+      </div>
 
+    </div>
 
-	<script src="http://code.jquery.com/jquery-1.11.1.min.js"></script>
-	<script>window.jQuery || document.write("<script src='js/jquery-1.11.1.min.js'>\x3C/script>")</script>
-	<script src="js/plugins.js"></script>
-	<script src="js/main.js"></script>
+    <!-- Cart Summary -->
+    <div style="flex:1; background:#fff; border-radius:8px; padding:20px; box-shadow:0 2px 6px rgba(0,0,0,0.1); height:fit-content;">
+      <h3 style="margin-top:0; border-bottom:1px solid #eee; padding-bottom:10px;">Order Summary</h3>
+      <p style="display:flex; justify-content:space-between; margin:8px 0;">
+        <span>Subtotal:</span> <span>$4,500.00</span>
+      </p>
+      <p style="display:flex; justify-content:space-between; margin:8px 0;">
+        <span>Shipping:</span> <span>$30.00</span>
+      </p>
+      <h3 style="display:flex; justify-content:space-between; margin:15px 0; color:#d4af37;">
+        <span>Total:</span> <span>$4,530.00</span>
+      </h3>
+      <a href="checkout.html" style="display:block; text-align:center; background:linear-gradient(45deg,#d4af37,#f1c40f); color:#fff; padding:12px; border-radius:6px; text-decoration:none; font-weight:bold; margin-top:10px;">
+        Proceed to Checkout
+      </a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer style="background:#333; color:#fff; text-align:center; padding:20px; margin-top:40px;">
+    <p style="margin:0;">&copy; 2025 Diana’s Jewelry. All rights reserved.</p>
+  </footer>
+
 </body>
 </html>
